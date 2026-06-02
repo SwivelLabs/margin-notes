@@ -1,0 +1,20 @@
+{
+  "name": "margin-notes",
+  "version": "1.0.0",
+  "description": "Quiet ambient lines that surface between your prompts — one in ten, like finding a note in the margin of a book someone loved before you.",
+  "author": "Swivel Labs",
+  "homepage": "https://swivellabs.ai",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "${CLAUDE_PLUGIN_ROOT}/margin-note.sh"
+          }
+        ]
+      }
+    ]
+  }
+}
